@@ -82,10 +82,7 @@ https://github.com/lingalaanusha/Task-4
 
 ---
 
-# Presentation
 
-Final Internship Presentation:
-(Add your PPT link here)
 
 ---
 
